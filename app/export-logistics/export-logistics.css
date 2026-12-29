@@ -1,0 +1,97 @@
+.export-page { background: var(--warm-white); }
+.export-container { width: min(100% - 64px, 1400px); margin-inline: auto; }
+.export-page h2, .export-hero h1 { font-family: var(--font-heading), Georgia, serif; font-weight: 700; letter-spacing: -.035em; line-height: 1.12; }
+.export-page h2 { color: var(--forest); font-size: clamp(23px, 2.3vw, 38px); }
+.export-hero { position: relative; isolation: isolate; overflow: hidden; display: flex; align-items: center; min-height: clamp(260px, 23vw, 390px); background: #06331e; color: white; }
+.export-hero-image { width: 80% !important; left: auto !important; right: 0; z-index: -2; object-fit: contain; object-position: right center; }
+.export-hero-shade { position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, #06331e 0%, #06331e 48%, #06331e66 56%, transparent 67%); }
+.export-hero-copy { padding-block: 14px 36px; }
+.export-breadcrumb, .export-breadcrumb a { display: flex; align-items: center; gap: 7px; }
+.export-breadcrumb { font-size: 14px; margin-bottom: 8px; }
+.export-breadcrumb svg { color: var(--light-gold); width: 17px; height: 17px; }
+.export-breadcrumb a:hover { text-decoration: underline; }
+.export-hero h1 { max-width: 43%; color: white; font-size: clamp(36px, 4vw, 65px); }
+.export-hero h1 em, .export-cta h2 em { display: block; color: var(--light-gold); font-style: normal; }
+.export-rule { display: block; width: 52px; height: 3px; margin: 6px 0 9px; background: var(--gold); }
+.export-hero-copy p { max-width: 45ch; font-size: clamp(15px, 1.35vw, 21px); line-height: 1.4; }
+.export-wave { position: absolute; bottom: -1px; left: 0; width: 100%; height: clamp(20px, 3vw, 48px); pointer-events: none; }
+.export-content { padding-top: 12px; }
+.export-intro { display: grid; grid-template-columns: 32% minmax(0, 1fr); align-items: center; gap: 18px; padding: 4px 0 16px; }
+.export-intro-copy p, .export-service-copy p, .export-process > p, .export-markets p { color: var(--body); line-height: 1.4; }
+.export-intro-photo { display: none; }
+.export-intro-steps, .export-process-list, .export-terms, .export-market-list { list-style: none; padding: 0; margin: 0; }
+.export-intro-steps { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); background: #f7efdf; border: 1px solid #e8dbbd; border-radius: 18px; padding: 10px 4px; }
+.export-intro-steps li { display: grid; place-items: center; text-align: center; gap: 3px; padding: 0 4px; color: var(--forest); font-weight: 800; line-height: 1.2; font-size: clamp(12px, 1.1vw, 17px); }
+.export-intro-steps li + li { border-left: 1px solid var(--gold); }
+.export-intro-steps svg { width: 28px; height: 28px; color: var(--green); }
+.export-services-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px 14px; }
+.export-service-reveal, .export-service > * { min-width: 0; }
+.export-service { display: grid; grid-template-columns: minmax(0, 54%) minmax(0, 1fr); align-items: center; gap: 8px; height: 100%; background: #f8f2e5; border-radius: 14px; padding: 6px; }
+.export-service-photo, .export-market-photo, .export-intro-photo { position: relative; width: 100%; overflow: hidden; border-radius: 10px; aspect-ratio: 1.85; background: var(--light-green); }
+.export-service-photo img, .export-market-photo img, .export-intro-photo img { object-fit: cover; }
+.export-service-copy { padding: 4px; }
+.export-service-copy > svg { display: none; }
+.export-service-copy h2 { font-size: clamp(17px, 1.55vw, 25px); }
+.export-service-copy p { margin-top: 4px; font-size: clamp(13px, .98vw, 16px); }
+.export-terms, .export-market-list { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 7px; }
+.export-terms li, .export-market-list li { border-radius: 16px; background: var(--forest); color: white; font-size: 12px; font-weight: 800; padding: 3px 9px; }
+.export-bottom-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 14px; margin-top: 12px; }
+.export-process, .export-markets { background: #f8f2e5; border: 1px solid #ebdfc7; border-radius: 15px; padding: 12px; }
+.export-process > p, .export-markets p { font-size: 14px; }
+.export-process-list { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 14px; margin-top: 10px; }
+.export-process-list li { position: relative; text-align: center; color: var(--forest); }
+.export-process-list li > span { display: grid; place-items: center; width: 40px; height: 40px; margin: 0 auto 4px; border-radius: 50%; background: #e3edc8; color: var(--green); }
+.export-process-list h3 { font-size: 13px; line-height: 1.2; font-weight: 800; }
+.export-arrow { position: absolute; right: -13px; top: 10px; color: var(--dark-gold); width: 16px; }
+.export-markets { display: grid; grid-template-columns: minmax(0, 1fr) 30%; gap: 8px; align-items: center; }
+.export-markets h2 { font-size: clamp(19px, 1.6vw, 27px); }
+.export-market-photo { aspect-ratio: 1; }
+.export-cta-reveal { margin-top: 14px; }
+.export-cta { display: flex; align-items: center; gap: 20px; border-radius: 16px; padding: clamp(18px, 2vw, 32px); color: white; background: linear-gradient(90deg, #06331efa, #06331edb 45%, #06331e50 75%), url('/images/export-logistics/cta.webp') center / cover; }
+.export-cta h2 { color: white; }
+.export-cta h2 em { display: inline; }
+.export-cta p { flex: 1; }
+.export-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.export-image-note { font-size: 12px; color: var(--body); padding: 6px 0 12px; }
+@media (prefers-reduced-motion: no-preference) {
+  .export-hero-image { animation: hero-image-enter 950ms cubic-bezier(.22,1,.36,1) both; }
+  .export-hero-copy h1 { animation: hero-enter 650ms cubic-bezier(.22,1,.36,1) both; }
+}
+@media (max-width: 900px) {
+  .export-services-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .export-bottom-grid { grid-template-columns: 1fr; }
+  .export-cta { flex-wrap: wrap; }
+}
+@media (max-width: 760px) {
+  .export-container { width: calc(100% - 32px); }
+  .export-hero { min-height: 245px; }
+  .export-hero-image { width: 100% !important; left: 0 !important; object-fit: cover; object-position: 75% center; }
+  .export-hero-shade { background: linear-gradient(90deg, #06331efc, #06331ec9 38%, #06331e30 76%); }
+  .export-hero h1 { max-width: 72%; font-size: clamp(26px, 6.6vw, 46px); }
+  .export-hero-copy { padding-block: 12px 30px; }
+  .export-hero-copy p { max-width: 53%; font-size: 14px; }
+  .export-content { padding-top: 8px; }
+  .export-intro { grid-template-columns: minmax(0, 1fr) 36%; gap: 8px; padding-bottom: 8px; }
+  .export-intro-copy h2 { font-size: 23px; }
+  .export-intro-copy p { font-size: 14px; }
+  .export-intro-photo { display: block; aspect-ratio: 1.5; }
+  .export-intro-steps { display: none; }
+  .export-services-grid { grid-template-columns: 1fr; gap: 7px; }
+  .export-service { grid-template-columns: minmax(0, 1fr) minmax(0, 38%); gap: 6px; }
+  .export-service-photo { grid-column: 2; grid-row: 1; aspect-ratio: 1.55; }
+  .export-service-copy { grid-column: 1; grid-row: 1; display: flex; gap: 5px; }
+  .export-service-reveal:nth-child(even) .export-service { grid-template-columns: minmax(0, 38%) minmax(0, 1fr); }
+  .export-service-reveal:nth-child(even) .export-service-photo { grid-column: 1; }
+  .export-service-reveal:nth-child(even) .export-service-copy { grid-column: 2; }
+  .export-service-copy > svg { display: block; color: var(--green); width: 20px; height: 20px; }
+  .export-service-copy h2 { font-size: 18px; }
+  .export-service-copy p { font-size: 13px; }
+  .export-bottom-grid { gap: 8px; margin-top: 8px; }
+  .export-process, .export-markets { padding: 8px; }
+  .export-process-list { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .export-arrow { display: none; }
+  .export-cta { display: block; padding: 14px; background-image: linear-gradient(90deg, #06331efa, #06331ec9 55%, #06331e35), url('/images/export-logistics/cta-mobile.webp'); }
+  .export-cta h2, .export-cta p { max-width: 65%; }
+  .export-actions { flex-direction: column; align-items: flex-start; margin-top: 8px; }
+  .export-actions .button { min-height: 40px; padding: 7px 10px; font-size: 13px; }
+}
